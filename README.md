@@ -122,13 +122,13 @@ ts-node
 ## 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/imon-n/assignment5-frontend.git
+git clone https://github.com/Jakia123sultana/SkillBridge
 ```
 
 ## 2️⃣ Navigate to the project
 
 ```bash
-cd assignment5-frontend
+cd SkillBridge
 ```
 
 ## 3️⃣ Install dependencies
@@ -231,20 +231,20 @@ Backend
 
 # 👨‍💻 Author
 
-**Nur Mohammad Imon**
+**Jakia Sultana**
 
-Electrical & Electronic Engineering Student
+Computer Science & Engineering Student
 
 University of Chittagong
 
 GitHub:
-https://github.com/imon-n
+https://github.com/Jakia123sultana
 
 LinkedIn:
-https://linkedin.com/in/nur-mohammad-imon-29a2b4255
+linkedin.com/in/jakia-sultana-ania
 
 Email:
-imon.eeecu@gmail.com
+jakiasultanaania@gmail.com
 
 ---
 
